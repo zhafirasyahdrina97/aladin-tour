@@ -1,21 +1,333 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Aladin Tour - CV Aladin Berkah Jaya"><title>Layanan | Aladin Tour</title><link rel="stylesheet" href="css/style.css"></head><body>
-<div class="topline"></div><header class="header"><div class="container nav">
-<a class="brand" href="index.html"><span class="brand-mark">A</span><span>ALADIN TOUR<small>CV ALADIN BERKAH JAYA</small></span></a>
-<nav class="navlinks"><a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="layanan.html">Layanan</a><a href="insight.html">Insight</a><a href="kontak.html">Kontak</a></nav>
-<div class="nav-actions"><button class="icon-btn" id="themeToggle" aria-label="Ganti tema">☾</button><a class="btn" href="kontak.html">Hubungi Kami ↗</a><button class="menu-btn" id="menuToggle" aria-label="Buka menu">☰</button></div>
-</div></header>
 
-<main><section class="page-hero"><div class="container"><div class="breadcrumb">Beranda / Layanan</div><h1>Designed for the way<br>you want to travel.</h1><p>Rangkaian layanan perjalanan yang dapat disesuaikan dengan tujuan, kebutuhan, dan karakter peserta.</p></div></section>
-<section class="section"><div class="container"><div class="section-head reveal"><div><div class="eyebrow">Our services</div><h2>Explore the possibilities.</h2></div><p>Pilih kategori untuk melihat pendekatan layanan yang relevan.</p></div><div class="toolbar"><button class="filter-btn active" data-filter="all">Semua layanan</button><button class="filter-btn" data-filter="planning">Perencanaan</button><button class="filter-btn" data-filter="support">Pendampingan</button><button class="filter-btn" data-filter="experience">Pengalaman</button></div><div class="cards">
-<article class="card service-card reveal" data-category="planning"><div class="service-top"><span>01 / PLANNING</span></div><div class="service-body"><h3>Tailor-made trip</h3><p>Perjalanan yang disusun berdasarkan kebutuhan dan preferensi pelanggan.</p><ul><li>Penyesuaian rencana perjalanan</li><li>Koordinasi kebutuhan kelompok</li><li>Pengaturan alur kegiatan</li></ul></div></article>
-<article class="card service-card reveal" data-category="support"><div class="service-top"><span>02 / ASSISTANCE</span></div><div class="service-body"><h3>Travel assistance</h3><p>Dukungan dan pendampingan untuk membantu perjalanan berjalan lebih terorganisasi.</p><ul><li>Koordinasi selama perjalanan</li><li>Pendampingan peserta</li><li>Komunikasi kebutuhan perjalanan</li></ul></div></article>
-<article class="card service-card reveal" data-category="experience"><div class="service-top"><span>03 / EXPERIENCE</span></div><div class="service-body"><h3>Travel documentation</h3><p>Dokumentasi perjalanan untuk mengabadikan momen penting selama kegiatan.</p><ul><li>Dedicated photographer</li><li>Dokumentasi momen perjalanan</li><li>Pengalaman yang lebih personal</li></ul></div></article>
-<article class="card service-card reveal" data-category="planning"><div class="service-top"><span>04 / PARTNERS</span></div><div class="service-body"><h3>Selected partners</h3><p>Perhatian pada pemilihan mitra pendukung untuk kebutuhan perjalanan.</p><ul><li>Koordinasi mitra</li><li>Penyesuaian kebutuhan layanan</li><li>Perencanaan yang terintegrasi</li></ul></div></article>
-</div></div></section><section class="section section-paper"><div class="container split"><div><div class="eyebrow">Let's plan together</div><h2>Your next journey starts here.</h2><p>Ceritakan gambaran perjalanan yang ingin Anda rencanakan. Tim Aladin dapat membantu mendiskusikan kebutuhan awalnya.</p><a class="btn" href="kontak.html">Diskusikan perjalanan ↗</a></div><div class="quote-panel"><small>ALADIN TOUR</small><p>“Your holiday, thoughtfully planned.”</p><small>CV ALADIN BERKAH JAYA</small></div></div></section></main>
+<!DOCTYPE html>
+<html lang="id">
 
-<footer class="footer"><div class="container"><div class="footer-grid">
-<div><div class="brand" style="color:white"><span class="brand-mark" style="background:#c49a58">A</span><span>ALADIN TOUR<small style="color:#aab6c2">CV ALADIN BERKAH JAYA</small></span></div><p style="max-width:340px;margin-top:20px">Merancang perjalanan dengan perhatian pada pengalaman, kenyamanan, dan kebutuhan setiap pelanggan.</p></div>
-<div><h4>Jelajahi</h4><div class="footer-links"><a href="tentang.html">Tentang Kami</a><a href="layanan.html">Layanan</a><a href="insight.html">Insight</a></div></div>
-<div><h4>Informasi</h4><div class="footer-links"><a href="kontak.html">Hubungi Kami</a><a href="kontak.html">Konsultasi Perjalanan</a><a href="index.html">Kembali ke Beranda</a></div></div>
-</div><div class="copyright">© 2026 CV Aladin Berkah Jaya. Seluruh hak cipta dilindungi.</div></div></footer><button class="backtop" aria-label="Kembali ke atas">↑</button><script src="js/main.js"></script>
-</body></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aladin Tour - CV Aladin Berkah Jaya">
+    <title>Layanan | Aladin Tour</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="topline"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">A</span>
+                <span>
+                    ALADIN TOUR
+                    <small>CV ALADIN BERKAH JAYA</small>
+                </span>
+            </a>
+
+            <nav class="navlinks">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang Kami</a>
+                <a href="layanan.html">Layanan</a>
+                <a href="insight.html">Wawasan</a>
+                <a href="kontak.html">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="themeToggle" aria-label="Ganti tema">☾</button>
+                <a class="btn" href="kontak.html">Hubungi Kami ↗</a>
+                <button class="menu-btn" id="menuToggle" aria-label="Buka menu">☰</button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main>
+
+        <!-- PEMBUKA HALAMAN -->
+        <section class="page-hero">
+            <div class="container">
+
+                <div class="breadcrumb">
+                    Beranda / Layanan
+                </div>
+
+                <h1>
+                    Dirancang sesuai
+                    <br>
+                    perjalanan impian Anda.
+                </h1>
+
+                <p>
+                    Beragam layanan perjalanan yang dapat disesuaikan
+                    dengan tujuan, kebutuhan, dan karakter setiap peserta.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- DAFTAR LAYANAN -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-head reveal">
+                    <div>
+                        <div class="eyebrow">
+                            Layanan Kami
+                        </div>
+
+                        <h2>
+                            Temukan pilihan perjalanan Anda.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Pilih kategori untuk menemukan layanan
+                        yang sesuai dengan kebutuhan perjalanan Anda.
+                    </p>
+                </div>
+
+                <!-- PENYARING KATEGORI -->
+                <div class="toolbar">
+
+                    <button class="filter-btn active" data-filter="all">
+                        Semua Layanan
+                    </button>
+
+                    <button class="filter-btn" data-filter="planning">
+                        Perencanaan
+                    </button>
+
+                    <button class="filter-btn" data-filter="support">
+                        Pendampingan
+                    </button>
+
+                    <button class="filter-btn" data-filter="experience">
+                        Pengalaman
+                    </button>
+
+                </div>
+
+                <!-- KARTU LAYANAN -->
+                <div class="cards">
+
+                    <!-- LAYANAN 01 -->
+                    <article class="card service-card reveal" data-category="planning">
+
+                        <div class="service-top">
+                            <span>01 / PERENCANAAN</span>
+                        </div>
+
+                        <div class="service-body">
+
+                            <h3>Perjalanan Sesuai Keinginan</h3>
+
+                            <p>
+                                Perjalanan yang dirancang berdasarkan
+                                kebutuhan dan preferensi setiap pelanggan.
+                            </p>
+
+                            <ul>
+                                <li>Penyesuaian rencana perjalanan</li>
+                                <li>Koordinasi kebutuhan kelompok</li>
+                                <li>Penyusunan rangkaian kegiatan</li>
+                            </ul>
+
+                        </div>
+                    </article>
+
+                    <!-- LAYANAN 02 -->
+                    <article class="card service-card reveal" data-category="support">
+
+                        <div class="service-top">
+                            <span>02 / PENDAMPINGAN</span>
+                        </div>
+
+                        <div class="service-body">
+
+                            <h3>Pendampingan Perjalanan</h3>
+
+                            <p>
+                                Dukungan dan pendampingan untuk membantu
+                                perjalanan berjalan dengan nyaman dan terorganisasi.
+                            </p>
+
+                            <ul>
+                                <li>Koordinasi selama perjalanan</li>
+                                <li>Pendampingan peserta</li>
+                                <li>Komunikasi kebutuhan perjalanan</li>
+                            </ul>
+
+                        </div>
+                    </article>
+
+                    <!-- LAYANAN 03 -->
+                    <article class="card service-card reveal" data-category="experience">
+
+                        <div class="service-top">
+                            <span>03 / PENGALAMAN</span>
+                        </div>
+
+                        <div class="service-body">
+
+                            <h3>Dokumentasi Perjalanan</h3>
+
+                            <p>
+                                Layanan dokumentasi untuk mengabadikan
+                                berbagai momen berkesan selama perjalanan.
+                            </p>
+
+                            <ul>
+                                <li>Layanan fotografer khusus</li>
+                                <li>Dokumentasi momen perjalanan</li>
+                                <li>Pengalaman yang lebih personal</li>
+                            </ul>
+
+                        </div>
+                    </article>
+
+                    <!-- LAYANAN 04 -->
+                    <article class="card service-card reveal" data-category="planning">
+
+                        <div class="service-top">
+                            <span>04 / KEMITRAAN</span>
+                        </div>
+
+                        <div class="service-body">
+
+                            <h3>Mitra Perjalanan Terpilih</h3>
+
+                            <p>
+                                Pemilihan mitra pendukung yang disesuaikan
+                                dengan berbagai kebutuhan perjalanan.
+                            </p>
+
+                            <ul>
+                                <li>Koordinasi dengan mitra</li>
+                                <li>Penyesuaian kebutuhan layanan</li>
+                                <li>Perencanaan perjalanan terpadu</li>
+                            </ul>
+
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AJAKAN KONSULTASI -->
+        <section class="section section-paper">
+            <div class="container split">
+
+                <div>
+
+                    <div class="eyebrow">
+                        Mari Rencanakan Bersama
+                    </div>
+
+                    <h2>
+                        Perjalanan berikutnya dimulai di sini.
+                    </h2>
+
+                    <p>
+                        Ceritakan gambaran perjalanan yang ingin Anda
+                        rencanakan. Tim Aladin Tour siap membantu
+                        mendiskusikan kebutuhan perjalanan Anda.
+                    </p>
+
+                    <a class="btn" href="kontak.html">
+                        Diskusikan Perjalanan ↗
+                    </a>
+
+                </div>
+
+                <div class="quote-panel">
+
+                    <small>ALADIN TOUR</small>
+
+                    <p>
+                        “Liburan Anda, kami rencanakan dengan sepenuh perhatian.”
+                    </p>
+
+                    <small>CV ALADIN BERKAH JAYA</small>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- KAKI HALAMAN -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <div class="brand" style="color:white">
+
+                        <span class="brand-mark" style="background:#c49a58">
+                            A
+                        </span>
+
+                        <span>
+                            ALADIN TOUR
+                            <small style="color:#aab6c2">
+                                CV ALADIN BERKAH JAYA
+                            </small>
+                        </span>
+
+                    </div>
+
+                    <p style="max-width:340px;margin-top:20px">
+                        Merancang perjalanan dengan memperhatikan
+                        pengalaman, kenyamanan, dan kebutuhan
+                        setiap pelanggan.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h4>Jelajahi</h4>
+
+                    <div class="footer-links">
+                        <a href="tentang.html">Tentang Kami</a>
+                        <a href="layanan.html">Layanan</a>
+                        <a href="insight.html">Wawasan</a>
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <h4>Informasi</h4>
+
+                    <div class="footer-links">
+                        <a href="kontak.html">Hubungi Kami</a>
+                        <a href="kontak.html">Konsultasi Perjalanan</a>
+                        <a href="index.html">Kembali ke Beranda</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 CV Aladin Berkah Jaya.
+                Seluruh hak cipta dilindungi.
+            </div>
+
+        </div>
+    </footer>
+
+    <button class="backtop" aria-label="Kembali ke atas">↑</button>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
